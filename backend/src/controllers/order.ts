@@ -26,7 +26,7 @@ const createOrder = async (
       return next(new BadRequestError('Сумма заказа не совпадает с суммой товаров'));
     }
 
-    return res.status(201).json({
+    return res.json({
       id: crypto.randomUUID(),
       total,
     });
