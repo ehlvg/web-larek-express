@@ -1,0 +1,11 @@
+{
+  "ignores": [
+    "tsconfig-paths",
+    "config",
+    "routes",
+    "middlewares",
+    "errors",
+    "controllers",
+    "models"
+  ]
+}
