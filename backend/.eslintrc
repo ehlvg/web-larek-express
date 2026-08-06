@@ -12,6 +12,7 @@
   "plugins": ["@typescript-eslint"],
   "settings": {
     "import/resolver": {
+      "typescript": {},
       "node": {
         "extensions": [".ts", ".js", ".json"]
       }
